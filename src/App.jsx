@@ -7,7 +7,7 @@ function App() {
       <h5>API Payload & Response Demo</h5>
       <p>Click the button below to send data to an API and see the response.</p>
 
-=      <DemoApiCall />
+     <DemoApiCall />
     </div>
   );
 }
